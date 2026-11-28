@@ -1469,6 +1469,23 @@
         "string"
       ],
       "type": "json_formatter"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "How to export the file json to CSV or XLSX format in Angularjs",
+      "keywords": [
+        "export",
+        "file",
+        "json",
+        "csv",
+        "xlsx",
+        "format",
+        "angularjs",
+        "new",
+        "angularjs",
+        "trying"
+      ],
+      "type": "json_formatter"
     }
   ],
   "metadata": {
