@@ -1503,6 +1503,23 @@
         "connected"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "How to set formatting with JavaScriptSerializer when JSON serializing?",
+      "keywords": [
+        "set",
+        "formatting",
+        "javascriptserializer",
+        "json",
+        "serializing",
+        "using",
+        "javascriptserializer",
+        "serializing",
+        "objects",
+        "file"
+      ],
+      "type": "json_formatter"
     }
   ],
   "metadata": {

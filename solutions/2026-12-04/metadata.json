@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "problem": {
+    "title": "How to set formatting with JavaScriptSerializer when JSON serializing?",
+    "description": "I am using JavaScriptSerializer for serializing objects to the file to the JSON format. But the result file has no readable formatting. How can I allow formating to get a readable file?",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/5881204/how-to-set-formatting-with-javascriptserializer-when-json-serializing",
+    "category": "general",
+    "keywords": [
+      "set",
+      "formatting",
+      "javascriptserializer",
+      "json",
+      "serializing",
+      "using",
+      "javascriptserializer",
+      "serializing",
+      "objects",
+      "file"
+    ],
+    "priority": 23,
+    "created_at": "2011-05-04T09:18:50+00:00",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "json_formatter",
+  "source": "Stack Overflow",
+  "category": "general"
+}
