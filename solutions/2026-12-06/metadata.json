@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "problem": {
+    "title": "jQuery $.getJSON method still giving CORS error",
+    "description": "Here's my code based off this question $(document).ready(function(){ $('#new-quote').click(function(){ var url = 'http://api.forismatic.com/api/1.0/?format=jsonp&jsonp=_'; $.getJSON(url, function(data){ console.log(data); }); }); }); This get's me the error: XMLHttpRequest cannot load http://api.forismatic.com/api/1.0/?format=jsonp&jsonp= . Redirect from ' http://api.forismatic.com/api/1.0/?format=jsonp&jsonp= ' to ' http://forismatic.com/ ' has been blocked by CORS policy: No 'Access-Control-Al",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/41242502/jquery-getjson-method-still-giving-cors-error",
+    "category": "webdev",
+    "keywords": [
+      "jquery",
+      "getjson",
+      "method",
+      "still",
+      "giving",
+      "cors",
+      "error",
+      "here",
+      "code",
+      "based"
+    ],
+    "priority": 20,
+    "created_at": "2016-12-20T12:35:14+00:00",
+    "reason": "Trending problem in webdev category"
+  },
+  "solution_type": "url_shortener",
+  "source": "Stack Overflow",
+  "category": "webdev"
+}

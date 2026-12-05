@@ -1537,6 +1537,23 @@
         "java"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "jQuery $.getJSON method still giving CORS error",
+      "keywords": [
+        "jquery",
+        "getjson",
+        "method",
+        "still",
+        "giving",
+        "cors",
+        "error",
+        "here",
+        "code",
+        "based"
+      ],
+      "type": "url_shortener"
     }
   ],
   "metadata": {
