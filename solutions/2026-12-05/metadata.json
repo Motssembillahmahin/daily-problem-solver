@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "problem": {
+    "title": "Java File can't open certain files",
+    "description": "I'm trying to open files from within Java with something like this: java.awt.Desktop.getDesktop().open(new File(\"c:\\\\coolfile.txt\"); Of course, it all works fine and dandy in most cases. HOWEVER! When I have a file with the unicode character u3000 , I cannot open it! Even if the file exists. For example: java.awt.Desktop.getDesktop().open(new File(\"c:\\\\coolfile\\u3000withweirdname.txt\"); I get an Exception, EVEN WHEN THE FILE EXISTS [java] java.io.IOException: Failed to open file:/E:/_prog/test%E",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/9628976/java-file-cant-open-certain-files",
+    "category": "general",
+    "keywords": [
+      "java",
+      "file",
+      "open",
+      "certain",
+      "files",
+      "trying",
+      "open",
+      "files",
+      "within",
+      "java"
+    ],
+    "priority": 21,
+    "created_at": "2012-03-09T04:32:36+00:00",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "general"
+}

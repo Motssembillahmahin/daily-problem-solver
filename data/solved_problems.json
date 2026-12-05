@@ -1520,6 +1520,23 @@
         "file"
       ],
       "type": "json_formatter"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Java File can't open certain files",
+      "keywords": [
+        "java",
+        "file",
+        "open",
+        "certain",
+        "files",
+        "trying",
+        "open",
+        "files",
+        "within",
+        "java"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
