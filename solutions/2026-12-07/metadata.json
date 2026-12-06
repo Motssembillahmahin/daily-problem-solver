@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "problem": {
+    "title": "Reset or re-read stdin in Python?",
+    "description": "I have some parsing scripts which accept input from either a file or stdin and parse them using pandas read_csv , which takes a file-like object as its input. Sometimes the header differs, so I had it set up with try-except to try reading in the file, but if it fails to parse, then try with an alternative header specification. This works for files, but if I use stdin as the input, it seems that the header line gets \"consumed\" by the first attempt at read_csv . I am wondering if there is a way to",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/36488278/reset-or-re-read-stdin-in-python",
+    "category": "general",
+    "keywords": [
+      "reset",
+      "read",
+      "stdin",
+      "python",
+      "parsing",
+      "scripts",
+      "accept",
+      "input",
+      "either",
+      "file"
+    ],
+    "priority": 20,
+    "created_at": "2016-04-07T22:24:46+00:00",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "general"
+}

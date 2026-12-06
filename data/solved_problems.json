@@ -1554,6 +1554,23 @@
         "based"
       ],
       "type": "url_shortener"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Reset or re-read stdin in Python?",
+      "keywords": [
+        "reset",
+        "read",
+        "stdin",
+        "python",
+        "parsing",
+        "scripts",
+        "accept",
+        "input",
+        "either",
+        "file"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
