@@ -1571,6 +1571,23 @@
         "file"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Trying to df.pivot() after pd.concat() to make a table but I got \"ValueError: Index contains duplicate entries, cannot reshape\"",
+      "keywords": [
+        "trying",
+        "pivot",
+        "after",
+        "concat",
+        "make",
+        "table",
+        "got",
+        "valueerror",
+        "index",
+        "contains"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
