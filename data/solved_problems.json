@@ -1588,6 +1588,23 @@
         "contains"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "How can I find encoding of a file via a script on Linux?",
+      "keywords": [
+        "find",
+        "encoding",
+        "file",
+        "via",
+        "script",
+        "linux",
+        "need",
+        "find",
+        "encoding",
+        "files"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
