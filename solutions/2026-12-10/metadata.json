@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "problem": {
+    "title": "JSON Parse error: Unrecognized token '?' in React Native",
+    "description": "I am working on React Native project and I try to transform datas from a server to JSON . I have already done it on other projects, so I know how it works, but this time I have an error : \" JSON Parse error: Unrecognized token '<' \". Here is my code : fetch('https://app.fr', { method: 'POST', headers: new Headers({ 'Content-Type': 'application/x-www-form-urlencoded', }), }) .then((response) => response.json()) When I do response.text() instead, I get a string which is a correct JSON format. So I",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/50084565/json-parse-error-unrecognized-token-in-react-native",
+    "category": "mobile",
+    "keywords": [
+      "json",
+      "parse",
+      "error",
+      "unrecognized",
+      "token",
+      "react",
+      "native",
+      "working",
+      "react",
+      "native"
+    ],
+    "priority": 20,
+    "created_at": "2018-04-29T08:03:27+00:00",
+    "reason": "Trending problem in mobile category"
+  },
+  "solution_type": "json_formatter",
+  "source": "Stack Overflow",
+  "category": "mobile"
+}

@@ -1605,6 +1605,23 @@
         "files"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "JSON Parse error: Unrecognized token '?' in React Native",
+      "keywords": [
+        "json",
+        "parse",
+        "error",
+        "unrecognized",
+        "token",
+        "react",
+        "native",
+        "working",
+        "react",
+        "native"
+      ],
+      "type": "json_formatter"
     }
   ],
   "metadata": {
