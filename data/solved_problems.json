@@ -1622,6 +1622,23 @@
         "native"
       ],
       "type": "json_formatter"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "unknown encoding: idna in socket.py",
+      "keywords": [
+        "unknown",
+        "encoding",
+        "idna",
+        "socket",
+        "got",
+        "strange",
+        "problem",
+        "socket",
+        "stemming",
+        "line"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {

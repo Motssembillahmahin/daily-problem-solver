@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "problem": {
+    "title": "unknown encoding: idna in socket.py",
+    "description": "Got a strange problem in socket.py stemming from the line: httpd = simple_server.make_server(\"\", port, WSGI.Controller) However this only happens in runtime mode, it runs ok in debug mode! File \"C:\\Program Files\\Python315\\Lib\\socket.py\", line 826, in getfqdn hostname, aliases, ipaddrs = gethostbyaddr(name) ~~~~~~~~~~~~~^^^^^^ LookupError: unknown encoding: idna Main.py : from wsgiref import simple_server import Import1 def dummy(): pass httpd = simple_server.make_server(\"\", 8000, dummy) Import1.",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/80019322/unknown-encoding-idna-in-socket-py",
+    "category": "general",
+    "keywords": [
+      "unknown",
+      "encoding",
+      "idna",
+      "socket",
+      "got",
+      "strange",
+      "problem",
+      "socket",
+      "stemming",
+      "line"
+    ],
+    "priority": 19,
+    "created_at": "2026-11-29T13:47:44+00:00",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "general"
+}
