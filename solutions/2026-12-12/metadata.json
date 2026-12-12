@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "problem": {
+    "title": "Bug: after upgrading from 0.3.0, my graph is invisible inside any project and migrate cannot find it",
+    "description": "### What happens On 0.3.0 every project used one graph at `~/.selfgraph/default.kuzu`. After upgrading to main, I ran the CLI inside a project folder (a git repo under my home). SelfGraph does not see that file at all: - the default open tries to start a fresh HydraDB node for the project instead of raising `store_migration_required`, and it writes `migrated` into the new node folder even though the start failed; - `selfgraph migrate` says there is no graph, because it only looks for `~/.selfgra",
+    "source": "GitHub Issues",
+    "url": "https://github.com/hydra-db/selfgraph/issues/1208",
+    "category": "general",
+    "keywords": [
+      "bug",
+      "after",
+      "upgrading",
+      "graph",
+      "invisible",
+      "inside",
+      "any",
+      "project",
+      "migrate",
+      "cannot"
+    ],
+    "priority": 16,
+    "created_at": "2026-12-12T08:51:00Z",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "GitHub Issues",
+  "category": "general"
+}

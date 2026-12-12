@@ -1639,6 +1639,23 @@
         "line"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Bug: after upgrading from 0.3.0, my graph is invisible inside any project and migrate cannot find it",
+      "keywords": [
+        "bug",
+        "after",
+        "upgrading",
+        "graph",
+        "invisible",
+        "inside",
+        "any",
+        "project",
+        "migrate",
+        "cannot"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
