@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "problem": {
+    "title": "fix(recovery): session_cap_split intake and apply-split must reuse legacy unmarked splits instead of duplicating",
+    "description": "## Problem Terminal-blocker intake offers `next_action: session_cap_split` for parents that were split before the helper wrote public markers. Such a split exists only as a brief-owner section ` -->` plus a native `blocked_by` edge, with no ` -->` marker. On that queue entry, following `reference/recovery-policy.md` literally (`recovery-policy-helper.sh apply-split`) files a duplicate split. `_rp_find_split` matches only the marker, so it misses the existing chain. Observed this pulse cycle: a m",
+    "source": "GitHub Issues",
+    "url": "https://github.com/marcusquinn/aidevops/issues/42846",
+    "category": "general",
+    "keywords": [
+      "fix",
+      "recovery",
+      "session_cap_split",
+      "intake",
+      "apply",
+      "split",
+      "must",
+      "reuse",
+      "legacy",
+      "unmarked"
+    ],
+    "priority": 17,
+    "created_at": "2026-12-13T05:36:00Z",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "GitHub Issues",
+  "category": "general"
+}

@@ -1656,6 +1656,23 @@
         "cannot"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "fix(recovery): session_cap_split intake and apply-split must reuse legacy unmarked splits instead of duplicating",
+      "keywords": [
+        "fix",
+        "recovery",
+        "session_cap_split",
+        "intake",
+        "apply",
+        "split",
+        "must",
+        "reuse",
+        "legacy",
+        "unmarked"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
