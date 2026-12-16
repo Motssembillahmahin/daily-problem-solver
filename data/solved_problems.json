@@ -1690,6 +1690,23 @@
         "email"
       ],
       "type": "email_validator"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Link the source issue in public factory Slack run posts",
+      "keywords": [
+        "link",
+        "source",
+        "issue",
+        "public",
+        "factory",
+        "slack",
+        "run",
+        "posts",
+        "problem",
+        "main"
+      ],
+      "type": "url_shortener"
     }
   ],
   "metadata": {

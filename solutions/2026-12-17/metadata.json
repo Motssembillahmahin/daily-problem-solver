@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "problem": {
+    "title": "Link the source issue in public factory Slack run posts",
+    "description": "## Problem On `main`, a newly admitted factory run's public Slack thread root renders `Factory run `. Its progress card also renders the UUID. Someone following the channel cannot open the source issue from the run announcement. This regresses the private factory Slack root/card behavior, which carries the issue URL. The current public progress test asserts the UUID in the root, so it does not catch the regression. Relevant production paths: `apps/worker/src/curie_worker/factory_slack_progress.p",
+    "source": "GitHub Issues",
+    "url": "https://github.com/curie-eng/curie/issues/6341",
+    "category": "general",
+    "keywords": [
+      "link",
+      "source",
+      "issue",
+      "public",
+      "factory",
+      "slack",
+      "run",
+      "posts",
+      "problem",
+      "main"
+    ],
+    "priority": 16,
+    "created_at": "2026-12-16T23:17:28Z",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "url_shortener",
+  "source": "GitHub Issues",
+  "category": "general"
+}
