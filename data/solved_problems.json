@@ -1707,6 +1707,23 @@
         "main"
       ],
       "type": "url_shortener"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "How to add images to models (tables) and save it to database in FastAPI framework?",
+      "keywords": [
+        "add",
+        "images",
+        "models",
+        "tables",
+        "save",
+        "database",
+        "fastapi",
+        "framework",
+        "deal",
+        "fastapi"
+      ],
+      "type": "url_shortener"
     }
   ],
   "metadata": {

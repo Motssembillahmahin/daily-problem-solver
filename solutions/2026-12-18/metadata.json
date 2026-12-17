@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "problem": {
+    "title": "How to add images to models (tables) and save it to database in FastAPI framework?",
+    "description": "I deal with FastAPI and can't figure out how to make simple (from the point of view of my experience with django) thing - add a product with an image to the database. As I understood it, the image should be stored in a static folder and only a link to it should be stored in the database. Based on the information from the official documentation, I have added this scheme schema.py from pydantic import BaseModel, HttpUrl from typing import Optional class ProductImageSchema(BaseModel): url: HttpUrl ",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/63017929/how-to-add-images-to-models-tables-and-save-it-to-database-in-fastapi-framewor",
+    "category": "data",
+    "keywords": [
+      "add",
+      "images",
+      "models",
+      "tables",
+      "save",
+      "database",
+      "fastapi",
+      "framework",
+      "deal",
+      "fastapi"
+    ],
+    "priority": 20,
+    "created_at": "2020-07-21T15:30:07+00:00",
+    "reason": "Trending problem in data category"
+  },
+  "solution_type": "url_shortener",
+  "source": "Stack Overflow",
+  "category": "data"
+}
