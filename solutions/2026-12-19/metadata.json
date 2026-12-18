@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "problem": {
+    "title": "How to run a Python script with ansible-playbook?",
+    "description": "I want to print result in ansible-playbook but not working. python script: #!/usr/bin/python3 import time while True: print(\"I'm alive\") time.sleep(5) deploy_python_script.yml: connection: local become: true vars: python_script_src: /home/ubuntu/scripts/python_script.py python_script_dest: /opt/web_service/python_script.py python_script_mode: \"0755\" python_interpreter: /usr/bin/python3 tasks: - name: Ensure destination directory exists file: path: /opt/web_service state: directory mode: \"0755\" -",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/78107707/how-to-run-a-python-script-with-ansible-playbook",
+    "category": "productivity",
+    "keywords": [
+      "run",
+      "python",
+      "script",
+      "ansible",
+      "playbook",
+      "want",
+      "print",
+      "result",
+      "ansible",
+      "playbook"
+    ],
+    "priority": 19,
+    "created_at": "2024-03-05T12:25:22+00:00",
+    "reason": "Trending problem in productivity category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "productivity"
+}

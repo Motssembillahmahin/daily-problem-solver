@@ -1724,6 +1724,23 @@
         "fastapi"
       ],
       "type": "url_shortener"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "How to run a Python script with ansible-playbook?",
+      "keywords": [
+        "run",
+        "python",
+        "script",
+        "ansible",
+        "playbook",
+        "want",
+        "print",
+        "result",
+        "ansible",
+        "playbook"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
