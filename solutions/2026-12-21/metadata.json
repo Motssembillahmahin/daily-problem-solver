@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "problem": {
+    "title": "Randomly getting \"Error reading SSH protocol banner\" in Paramiko",
+    "description": "I am trying to transfer CSV file from one server to another using Paramiko, SSH connection. I never had any issues with all transfers, but for some random files, I have that: SSHException: Error reading SSH protocol banner This is strange because it happens randomly on any file, given that size of the file is almost same. Is there any way to fix it? ssh = paramiko.SSHClient() ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy()) ssh.connect(**self.config, timeout=10, banner_timeout=60)` afte",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/76206500/randomly-getting-error-reading-ssh-protocol-banner-in-paramiko",
+    "category": "data",
+    "keywords": [
+      "randomly",
+      "getting",
+      "error",
+      "reading",
+      "ssh",
+      "protocol",
+      "banner",
+      "paramiko",
+      "trying",
+      "transfer"
+    ],
+    "priority": 20,
+    "created_at": "2023-05-09T06:40:56+00:00",
+    "reason": "Trending problem in data category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "data"
+}

@@ -1741,6 +1741,23 @@
         "playbook"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Randomly getting \"Error reading SSH protocol banner\" in Paramiko",
+      "keywords": [
+        "randomly",
+        "getting",
+        "error",
+        "reading",
+        "ssh",
+        "protocol",
+        "banner",
+        "paramiko",
+        "trying",
+        "transfer"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
