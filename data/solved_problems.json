@@ -1775,6 +1775,23 @@
         "ext"
       ],
       "type": "json_formatter"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Java File with filename in UTF-8",
+      "keywords": [
+        "java",
+        "file",
+        "filename",
+        "utf",
+        "writing",
+        "web",
+        "application",
+        "running",
+        "tomcat",
+        "within"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
