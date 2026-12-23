@@ -1792,6 +1792,23 @@
         "within"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "How to improve `shutil.rmtree` performance on PolarDB-Filesystem over FUSE?",
+      "keywords": [
+        "improve",
+        "shutil",
+        "rmtree",
+        "performance",
+        "polardb",
+        "filesystem",
+        "over",
+        "fuse",
+        "using",
+        "python"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
