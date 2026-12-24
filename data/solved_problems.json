@@ -1809,6 +1809,23 @@
         "python"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "[3.1] Follow-ups to reading files before the reply: restarts, storage down, voice notes counted twice",
+      "keywords": [
+        "follow",
+        "ups",
+        "reading",
+        "files",
+        "before",
+        "reply",
+        "restarts",
+        "storage",
+        "down",
+        "voice"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "problem": {
+    "title": "[3.1] Follow-ups to reading files before the reply: restarts, storage down, voice notes counted twice",
+    "description": "## Why The second review of #486 (files read and saved before the reply) found the main fix sound and safe to release, with four follow-ups. Each was reproduced with a test: https://github.com/yangelides17/zoh-mvp-v3/pull/486 ## Serves #482 (one file pipeline, tracker 3.1): each file is read fully, understood once and found once. ## What's wrong and what should happen 1. **A file already read can be marked failed.** A text picked up after a restart downloads its file again. If that download fail",
+    "source": "GitHub Issues",
+    "url": "https://github.com/yangelides17/zoh-mvp-v3/issues/506",
+    "category": "automation",
+    "keywords": [
+      "follow",
+      "ups",
+      "reading",
+      "files",
+      "before",
+      "reply",
+      "restarts",
+      "storage",
+      "down",
+      "voice"
+    ],
+    "priority": 16,
+    "created_at": "2026-12-24T21:03:25Z",
+    "reason": "Trending problem in automation category"
+  },
+  "solution_type": "file_organizer",
+  "source": "GitHub Issues",
+  "category": "automation"
+}
