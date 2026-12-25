@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-26",
+  "problem": {
+    "title": "Jupyter Notebook: check the hdfs directory content",
+    "description": "I am using the Jupyter Notebook, and here is one of the path I have used: my_df = sqlContext.read.parquet('hdfs://myPath/user/hive/warehouse/myDB.db/myTable/**') Since I want to check what's under hdfs://myPath/user/hive/warehouse I did: !ls hdfs://myPath/user/hive/warehouse Then I got errors: ls: cannot access hdfs://myPath/user/hive/warehouse: No such file or directory Am I missing anything? What's the proper way for viewing a directory content from the Jupyter Notebook? Thanks!",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/39086664/jupyter-notebook-check-the-hdfs-directory-content",
+    "category": "general",
+    "keywords": [
+      "jupyter",
+      "notebook",
+      "check",
+      "hdfs",
+      "directory",
+      "content",
+      "using",
+      "jupyter",
+      "notebook",
+      "here"
+    ],
+    "priority": 20,
+    "created_at": "2016-08-22T18:46:40+00:00",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "general"
+}

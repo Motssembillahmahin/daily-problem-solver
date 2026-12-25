@@ -1826,6 +1826,23 @@
         "voice"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Jupyter Notebook: check the hdfs directory content",
+      "keywords": [
+        "jupyter",
+        "notebook",
+        "check",
+        "hdfs",
+        "directory",
+        "content",
+        "using",
+        "jupyter",
+        "notebook",
+        "here"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
