@@ -1843,6 +1843,23 @@
         "here"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Symfony 1.4 dev logging not working",
+      "keywords": [
+        "symfony",
+        "dev",
+        "logging",
+        "working",
+        "having",
+        "trouble",
+        "getting",
+        "dev",
+        "environment",
+        "logs"
+      ],
+      "type": "log_analyzer"
     }
   ],
   "metadata": {
