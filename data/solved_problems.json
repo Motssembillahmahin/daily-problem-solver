@@ -1877,6 +1877,23 @@
         "while"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "How to ask the user for a specific path to be used with open()?",
+      "keywords": [
+        "ask",
+        "user",
+        "specific",
+        "path",
+        "used",
+        "open",
+        "trying",
+        "build",
+        "file",
+        "transfer"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
