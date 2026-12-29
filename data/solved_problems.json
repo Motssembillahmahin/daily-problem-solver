@@ -1860,6 +1860,23 @@
         "logs"
       ],
       "type": "log_analyzer"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "fix(windows): replacing a session's sign-in file or the stored grant can fail while another handle reads it",
+      "keywords": [
+        "fix",
+        "windows",
+        "replacing",
+        "session",
+        "sign",
+        "file",
+        "stored",
+        "grant",
+        "fail",
+        "while"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
