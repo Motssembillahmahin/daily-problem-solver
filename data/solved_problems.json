@@ -1894,6 +1894,23 @@
         "transfer"
       ],
       "type": "file_organizer"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Tab Containers ignore profile-specific extension settings, open duplicate welcome tabs, and lack container controls for Favorites",
+      "keywords": [
+        "tab",
+        "containers",
+        "ignore",
+        "profile",
+        "specific",
+        "extension",
+        "settings",
+        "open",
+        "duplicate",
+        "welcome"
+      ],
+      "type": "bookmark_manager"
     }
   ],
   "metadata": {
