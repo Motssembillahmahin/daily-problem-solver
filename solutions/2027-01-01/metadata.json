@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "problem": {
+    "title": "How can I set Python 3.5.2 as the default Python version on CentOS?",
+    "description": "Is there a way to set the Python 3.5.2 as the default Python version on CentOS 7? Currently, I have Python 2.7 installed as the default and Python 3.5.2 installed separately. I used the following commands: mv /usr/bin/python /usr/bin/python-old sudo ln -fs /usr/bin/python3 /usr/bin/python But after that, yum gives the error. -bash: /usr/bin/yum: /usr/bin/python: bad interpreter: No such file or directory Is there something I'm missing here? Note : It’s the similar, but opposite question of How c",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/45542690/how-can-i-set-python-3-5-2-as-the-default-python-version-on-centos",
+    "category": "general",
+    "keywords": [
+      "set",
+      "python",
+      "default",
+      "python",
+      "version",
+      "centos",
+      "there",
+      "way",
+      "set",
+      "python"
+    ],
+    "priority": 27,
+    "created_at": "2017-08-07T08:39:34+00:00",
+    "reason": "Trending problem in general category"
+  },
+  "solution_type": "file_organizer",
+  "source": "Stack Overflow",
+  "category": "general"
+}

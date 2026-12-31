@@ -1911,6 +1911,23 @@
         "welcome"
       ],
       "type": "bookmark_manager"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "How can I set Python 3.5.2 as the default Python version on CentOS?",
+      "keywords": [
+        "set",
+        "python",
+        "default",
+        "python",
+        "version",
+        "centos",
+        "there",
+        "way",
+        "set",
+        "python"
+      ],
+      "type": "file_organizer"
     }
   ],
   "metadata": {
