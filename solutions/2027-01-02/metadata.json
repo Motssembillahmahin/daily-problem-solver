@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "problem": {
+    "title": "how to redirect to a external 404 page python flask",
+    "description": "I am trying to redirect my 404 to a external URL like this: @app.route('404') def http_error_handler(error): return flask.redirect(\"http://www.exemple.com/404\"), 404 but it does not work. I keep getting: Not Found The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.",
+    "source": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions/29516093/how-to-redirect-to-a-external-404-page-python-flask",
+    "category": "mobile",
+    "keywords": [
+      "redirect",
+      "external",
+      "404",
+      "page",
+      "python",
+      "flask",
+      "trying",
+      "redirect",
+      "404",
+      "external"
+    ],
+    "priority": 23,
+    "created_at": "2015-04-08T13:31:03+00:00",
+    "reason": "Trending problem in mobile category"
+  },
+  "solution_type": "url_shortener",
+  "source": "Stack Overflow",
+  "category": "mobile"
+}
